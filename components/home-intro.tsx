@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { links } from "@/lib/links";
 import { Button, buttonClasses } from "./button";
-import { Icon, JourneyMotif } from "./brand";
+import { DistrictLogo, Icon } from "./brand";
 
 export function HomeIntro() {
   const [playing, setPlaying] = useState(false);
@@ -30,13 +30,13 @@ export function HomeIntro() {
           <br />
           PEOPLE WHO SHAPE THE FUTURE
         </p>
-        <div className="flex items-center gap-[60px]">
-          <h1 className="home-title min-w-0 md:w-[70.4348%]">
+        <div className="grid items-center md:grid-cols-[minmax(0,1fr)_clamp(180px,20vw,300px)] md:gap-8 lg:gap-[60px]">
+          <h1 className="home-title min-w-0">
             Journey to
             <br />
-            Excellence.
+            Excellence
           </h1>
-          <JourneyMotif size={240} className="hidden md:block" />
+          <DistrictLogo className="hidden w-full md:block" />
         </div>
         <div className="flex items-center justify-between md:hidden">
           <p className="small-text">
@@ -46,20 +46,21 @@ export function HomeIntro() {
             <br />
             of education.
           </p>
-          <JourneyMotif size={96} />
+          <DistrictLogo className="w-28" />
         </div>
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:items-center md:gap-6 lg:flex lg:justify-between">
-          <p className="small-text md:w-[280px]">
-            Anglophone East School District
-            <br />
-            Moncton, New Brunswick
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:items-end md:gap-6 xl:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)_auto]">
+          <p className="flex flex-col gap-2">
+            <span className="max-w-[420px] text-[24px] font-medium leading-[1.2] tracking-[-0.6px] md:text-[28px]">
+              Anglophone East School District
+            </span>
+            <span className="small-text">Moncton, New Brunswick</span>
           </p>
           <p className="small-text hidden md:block">
             Learn from each other.
             <br />
             Bring it back to your classroom.
           </p>
-          <div className="flex flex-col gap-3 md:col-span-2 md:flex-row">
+          <div className="flex flex-col gap-3 md:col-span-2 md:flex-row xl:col-span-1">
             <Button href="/events">Explore sessions</Button>
             <button className={buttonClasses("outline-dark")} onClick={play}>
               Watch the Video

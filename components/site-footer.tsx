@@ -1,5 +1,5 @@
 import { links } from "@/lib/links";
-import { Wordmark } from "./brand";
+import { JourneyLogo } from "./brand";
 
 export function SiteFooter({ home = false }: { home?: boolean }) {
   return (
@@ -31,7 +31,7 @@ export function SiteFooter({ home = false }: { home?: boolean }) {
           </address>
         </div>
         <div className="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
-          <Wordmark footer />
+          <JourneyLogo />
           <p className="eyebrow">
             JOURNEY TO EXCELLENCE
             <span className="hidden md:inline">{home ? " / 2026" : ""}</span>

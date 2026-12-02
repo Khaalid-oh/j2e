@@ -5,6 +5,7 @@ import { RailSection } from "@/components/section";
 import { Button } from "@/components/button";
 import { SiteFooter } from "@/components/site-footer";
 import { FAQAccordion } from "@/components/faq";
+import { LeadershipQuotes } from "@/components/leadership-quotes";
 import { homeMoments, photos } from "@/lib/photos";
 import { links } from "@/lib/links";
 
@@ -186,6 +187,7 @@ export default function Home() {
               ))}
             </div>
           </RailSection>
+          <LeadershipQuotes />
           <RailSection
             label="MEMORABLE MOMENTS"
             className="pb-16 pt-6 md:pb-24 md:pt-16"

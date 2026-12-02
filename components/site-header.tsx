@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useRef } from "react";
 import { links } from "@/lib/links";
 import { Button } from "./button";
-import { Icon, Wordmark } from "./brand";
+import { Icon, JourneyLogo } from "./brand";
 import { useModal } from "./use-modal";
 
 export function SiteHeader() {
@@ -15,7 +15,7 @@ export function SiteHeader() {
   return (
     <header className="bg-white">
       <div className="site-container flex h-[88px] items-center justify-between md:h-[104px]">
-        <Wordmark />
+        <JourneyLogo />
         <nav
           aria-label="Main navigation"
           className="hidden items-center gap-6 md:flex"
@@ -55,7 +55,7 @@ export function SiteHeader() {
       >
         <div className="flex items-center justify-between">
           <span className="flex" onClick={close}>
-            <Wordmark />
+            <JourneyLogo />
           </span>
           <button
             onClick={close}

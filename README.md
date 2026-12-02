@@ -22,8 +22,8 @@ Installed versions: **Next.js 16.4.6**, **React / React DOM 19.3.1**, **Tailwind
 
 ## Implemented behavior
 
-- Shared responsive navigation, active states, breadcrumbs, original bracket wordmarks, J2E motif, footer and portal links.
-- Complete homepage, original photographic video poster, YouTube player loaded only after Play, FAQ accordions and registration links.
+- Shared responsive navigation, active states, breadcrumbs, colored J2E logos, footer and portal links; the homepage hero features the supplied Anglophone East School District logo and a larger district name.
+- Complete homepage, original photographic video poster, YouTube player loaded only after Play, three portrait quotes, FAQ accordions and registration links.
 - Working event category filters, with Professional Learning and Classroom Practice both mapped to Learning.
 - All 30 original Drive photographs in a paginated gallery (12 per page), preserving the original twelve on page one, the staggered desktop composition, sequential mobile/keyboard order, clickable hero photographs and a full-screen viewer using `object-fit: contain`.
 - Previous/next wraparound, accurate counts, captions, categories, Escape and arrow keys, explicit Tab/Shift+Tab focus containment, focus restoration and background scroll locking.
@@ -33,11 +33,13 @@ Installed versions: **Next.js 16.4.6**, **React / React DOM 19.3.1**, **Tailwind
 
 Photo metadata is in [lib/photos.ts](lib/photos.ts); event examples are in [lib/events.ts](lib/events.ts); portal and video URLs are in [lib/links.ts](lib/links.ts). Event dates, venues, categories and destinations can be replaced in the dataset.
 
+Homepage quote content is in [lib/leadership-quotes.ts](lib/leadership-quotes.ts). Kathy is the portrait with glasses; Pam is the portrait without glasses. Their supplied quotes are retained. **Randy’s quote is temporary draft copy** and should be replaced with his own wording when available. The three supplied portraits and district logo are preserved in `public/images/j2e/` and served through Next.js image optimization.
+
 The four events are **illustrative programme examples**, not confirmed upcoming events. They deliberately retain “To be announced” dates and venues. “View event” opens the supplied sign-in portal until real detail URLs are provided.
 
 The homepage uses the owner-supplied **600+** participant metric. The 2026 retrospective, 100+ sessions, three days and 1:03 film duration follow the design. The owner should confirm these time-sensitive claims, contact information and portal availability before a public launch. No new dates or claims were invented.
 
-All **30 original photographs from the supplied folder** are saved in `public/images/j2e/`; no thumbnail exports are used as viewer originals. The **12 isolated SVG assets** were exported directly from Figma. There are **no unresolved assets or development placeholders**. [docs/asset-map.json](docs/asset-map.json) maps every file to its original filename or Figma node, source URL, usage, byte size and SHA-256 checksum.
+All **30 original photographs from the supplied folder** are saved in `public/images/j2e/`; no thumbnail exports are used as viewer originals. The **12 isolated SVG assets** were exported directly from Figma. There are **no unresolved assets**. [docs/asset-map.json](docs/asset-map.json) records original filenames, source provenance, usage, byte sizes and SHA-256 checksums, including the four additional owner-supplied images.
 
 Figma asset-download URLs returned empty SVG responses. The authorized native Figma `exportAsync({ format: 'SVG_STRING' })` workflow recovered the exact wordmarks, motif and custom icons. No replacement branding was drawn. The video poster was identified as `IMG_2600.jpg` and downloaded from the supplied Drive folder. Temporary Figma URLs are absent from application code.
 

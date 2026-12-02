@@ -1,32 +1,36 @@
 import Image from "next/image";
 import Link from "next/link";
 
-export function Wordmark({ footer = false }: { footer?: boolean }) {
+export function JourneyLogo() {
   return (
     <Link
       href="/"
       aria-label="Journey to Excellence — Home"
-      className={`relative inline-flex h-[55px] w-[134px] shrink-0 ${footer ? "footer-wordmark" : ""}`}
+      className="inline-flex size-14 shrink-0 md:size-16"
     >
       <Image
-        src="/images/j2e/wordmark.svg"
+        src="/images/j2e/journey-motif.svg"
         alt="Journey to Excellence"
-        width={136}
-        height={57}
+        width={64}
+        height={64}
         unoptimized
-        className={`absolute -left-px -top-px max-w-none ${footer ? "hidden md:block" : ""}`}
+        className="size-full"
       />
-      {footer && (
-        <Image
-          src="/images/j2e/wordmark-mobile-footer.svg"
-          alt="Journey to Excellence"
-          width={174}
-          height={56}
-          unoptimized
-          className="absolute left-0 top-0 max-w-none md:hidden"
-        />
-      )}
     </Link>
+  );
+}
+
+export function DistrictLogo({ className = "" }: { className?: string }) {
+  return (
+    <Image
+      src="/images/j2e/aesd-logo.jpeg"
+      alt="Anglophone East School District logo"
+      width={768}
+      height={727}
+      quality={90}
+      sizes="(max-width: 767px) 112px, (max-width: 899px) 180px, (max-width: 1499px) 20vw, 300px"
+      className={`h-auto shrink-0 ${className}`}
+    />
   );
 }
 

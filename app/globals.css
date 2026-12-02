@@ -172,10 +172,6 @@
   line-height: 62px;
   letter-spacing: -2px;
 }
-.footer-wordmark {
-  width: 174px;
-  height: 56px;
-}
 .viewer-control {
   display: flex;
   width: 48px;
@@ -260,10 +256,6 @@
     font-size: clamp(56px, 7.7778vw, 136px);
     line-height: 0.964286;
     letter-spacing: -0.0428571em;
-  }
-  .footer-wordmark {
-    width: 134px;
-    height: 55px;
   }
   .gallery-grid {
     row-gap: 48px;

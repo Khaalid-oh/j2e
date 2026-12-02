@@ -155,7 +155,7 @@
       "path": "public/images/j2e/wordmark.svg",
       "figmaNode": "42:258",
       "sourceUrl": "https://www.figma.com/design/t9QkArlTsktH3zv7rWjW5g/Journey-to-Excellence?node-id=42-258",
-      "usage": "Header, desktop footer and mobile menu",
+      "usage": "Original bracket wordmark retained as a design source; replaced in the interface by the colored J2E logo",
       "kind": "Exact isolated Figma SVG export",
       "bytes": 14244,
       "sha256": "40fe962844b49e917a4b6a69dca4d071d20023e11ae63e8dd16f5c08bb24b97c"
@@ -164,7 +164,7 @@
       "path": "public/images/j2e/wordmark-mobile-footer.svg",
       "figmaNode": "38:135",
       "sourceUrl": "https://www.figma.com/design/t9QkArlTsktH3zv7rWjW5g/Journey-to-Excellence?node-id=38-135",
-      "usage": "Mobile footer",
+      "usage": "Original bracket wordmark retained as a design source; replaced in the interface by the colored J2E logo",
       "kind": "Exact isolated Figma SVG export",
       "bytes": 14190,
       "sha256": "aa49fca49d4fba1e66a649a268073c775cfda2b26a4e29114c1e0cbdffca4244"
@@ -173,7 +173,7 @@
       "path": "public/images/j2e/journey-motif.svg",
       "figmaNode": "38:200",
       "sourceUrl": "https://www.figma.com/design/t9QkArlTsktH3zv7rWjW5g/Journey-to-Excellence?node-id=38-200",
-      "usage": "Homepage hero and the events/gallery calls to action; app icon",
+      "usage": "Shared header, mobile navigation and footer logo; community call-to-action motif; app icon source",
       "kind": "Exact isolated Figma SVG export",
       "bytes": 986,
       "sha256": "62c70e9054bdf7db1b946e21ab1b856aade6e48c5fea2fa6edecb733c50dcc41"
@@ -393,6 +393,42 @@
       "usage": "Gallery photo 14; paginated thumbnail and complete photograph viewer",
       "bytes": 6914988,
       "sha256": "de931b36bf623933d3ff07b52c7ef0d9140120a82d891fe3a5da0874223a37ae"
+    },
+    {
+      "path": "public/images/j2e/aesd-logo.jpeg",
+      "originalFilename": "AESD-logo.jpeg",
+      "source": "Provided by the project owner",
+      "usage": "Homepage hero district logo on desktop and mobile",
+      "kind": "Owner-supplied district logo",
+      "bytes": 137121,
+      "sha256": "98a65c657a5a21ae5cebc145fa140948f4705f4a83ddc24ff116db924f4d4682"
+    },
+    {
+      "path": "public/images/j2e/randy.png",
+      "originalFilename": "Randy in Purple M Polo.png",
+      "source": "Provided by the project owner",
+      "usage": "Homepage portrait quote: Randy",
+      "kind": "Owner-supplied portrait",
+      "bytes": 2172551,
+      "sha256": "22e6b52b7e234949b70493041a8a88bc2ba42aebfe753392623fa9f2d8737535"
+    },
+    {
+      "path": "public/images/j2e/kathy.png",
+      "originalFilename": "ChatGPT Image Dec 2, 2026, 10_44_56 PM.png",
+      "source": "Provided by the project owner",
+      "usage": "Homepage portrait quote: Kathy (with glasses)",
+      "kind": "Owner-supplied portrait",
+      "bytes": 2039615,
+      "sha256": "509daa78ad000572b644c1b900d069002d9182e2c9c9125cc55630f9db1034da"
+    },
+    {
+      "path": "public/images/j2e/pam.png",
+      "originalFilename": "ChatGPT Image Dec 2, 2026, 10_45_07 PM.png",
+      "source": "Provided by the project owner",
+      "usage": "Homepage portrait quote: Pam (without glasses)",
+      "kind": "Owner-supplied portrait",
+      "bytes": 1879340,
+      "sha256": "53c16393a7eb7f64d9a6fe575a7b541a47cec2b00e4ec8a60dfcc8fe9407e318"
     }
   ],
   "unresolvedAssets": []
