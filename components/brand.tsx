@@ -23,10 +23,10 @@ export function JourneyLogo() {
 export function DistrictLogo({ className = "" }: { className?: string }) {
   return (
     <Image
-      src="/images/j2e/aesd-logo.jpeg"
+      src="/images/j2e/aesd-logo.png"
       alt="Anglophone East School District logo"
-      width={768}
-      height={727}
+      width={1289}
+      height={1220}
       quality={90}
       sizes="(max-width: 767px) 112px, (max-width: 899px) 180px, (max-width: 1499px) 20vw, 300px"
       className={`h-auto shrink-0 ${className}`}
